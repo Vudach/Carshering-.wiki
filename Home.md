@@ -1,4 +1,4 @@
 Это вики по приложению "аренды автомобилей", которое разработалось для учебной практики в колледже.
 
 
-<img width="483" height="500" alt="image" src="https://github.com/user-attachments/assets/0f3ff105-6cb5-41bf-b252-e87f153f0942" />
+<img width="132" height="132" alt="image" src="https://github.com/user-attachments/assets/43f75390-2687-4cea-9b0f-49b10a87b216" />
